@@ -2,6 +2,12 @@
 
 An interactive MATLAB application for autonomous navigation of differential-drive robots, combining motion planning, trajectory optimization, and closed-loop control.
 
+## Application
+
+![App environment](assets/App%20environment%20screenshot.png)
+
+![Tracking results](assets/Unicycle%20navigation%20-%20tracking%20results.png)
+
 ## Features
 
 - Interactive 2D environment editor with draggable start and goal poses.
