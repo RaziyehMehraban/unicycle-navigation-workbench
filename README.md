@@ -4,7 +4,6 @@ An interactive MATLAB application for autonomous navigation of differential-driv
 
 ## Application
 
-![App environment](assets/App%20environment%20screenshot.png)
 
 ![Tracking results](assets/Unicycle%20navigation%20-%20tracking%20results.png)
 
